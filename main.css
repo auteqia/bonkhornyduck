@@ -1,0 +1,189 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-style: Arial,Helvetica,sans-serif;
+}
+
+body {
+    background-color: #f2e6ff;
+}
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    width:inherit;
+}
+
+
+
+.card {
+	background: white;
+	width: 300px;
+	user-select: none;
+	margin: 13px;
+	border-radius: 13px;
+	margin-top: 70px;
+	border: 2px solid rgb(34, 30, 30);
+	height: 510px;
+	-webkit-box-shadow: 1px 3px 10px 0px #0B325E, 5px 5px 15px 5px rgba(0,0,0,0);
+    transition: all 0.5s ease;
+}
+
+
+
+.card-image {
+    height: 250px;
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 11px 11px 0 0;
+}
+
+.centre{
+    text-align: center;
+    position:  absolute;
+    margin-bottom: 6px;
+    height:500px;
+
+}
+
+
+.card h2 {
+    padding: 10px;
+}
+
+.h1 {
+    display:flex;
+    text-align: center;
+}
+.card p {
+    padding: 10px;
+}
+
+.card a {
+	background-color: black;
+	color: white;
+	width: 50%;
+	padding: 15px 20px;
+	display: block;
+	text-align: center;
+	text-decoration: none;
+	position: absolute;
+	top: 84%;
+	left: 25%;
+	-webkit-box-shadow: 6px 12px 16px -4px rgba(0,0,0,0.42);
+	box-shadow: 6px 12px 16px -4px rgba(0,0,0,0.42);
+}
+
+.card:hover {
+    background-color: rgb(193, 151, 228);
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    transform: scale(1.05);
+  
+}
+
+
+
+/* CANARD UNITAIRE */
+
+.card-allonge-name {
+    background-color: #d9b3ff; 
+    width: 600px;
+    height: 200px;
+    margin: 130px; 
+    border-radius: 25px;
+    margin-top: 70px;
+    text-align:center;
+    text-shadow:aqua;
+    padding: 65px ;
+    font-family: Arial,Helvetica,sans-serif;
+   
+}
+.card-allonge-name:hover {
+    background-color: #e6ccff;
+    /*color: rgb(255, 255, 255);*/
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: all 0.5s ease;
+}
+.card-allonge-name p {
+    padding: 10px;
+    
+}
+.card-allonge-image {
+    height: 400px;
+    width: 500px;
+    margin-bottom: 15px;
+    background-size: cover;
+    border-radius: 0px;
+    display:block ;
+    margin-bottom: 60px;
+    z-index: -10;
+    
+}
+
+.card-allonge-image:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+    transition: all 0.6s ease;
+}
+
+
+#notbonkyet {
+    margin-top:100px;
+
+}
+
+#bonk{
+    display: none;
+    margin-top:40px;
+
+}
+
+
+
+
+#bonkbutton{
+   z-index: 1000;
+   display:flex;
+}
+
+#lunette{
+    display:none;
+    margin-top:40px;
+}
+
+#soucoupe1{
+    display: none;
+    margin-top:40px;
+}
+
+
+#soucoupe2{
+    display: none;
+    margin-top:40px;
+}
+
+#soucoupe3{
+    display: none;
+    margin-top:40px;
+}
+
+
+#soucoupe4{
+    display: none;
+    /*margin-top:40px;*/
+    
+}
+
+#escape{
+    display: none;
+    /*margin-top:40px;*/
+    
+}
+
+#follow{
+    display:none;
+    z-index: 10000;
+}
